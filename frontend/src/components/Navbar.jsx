@@ -1,13 +1,17 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Music2, Home, User, Mail, BookOpen, Menu, X, LogIn } from 'lucide-react';
+import { Music2, Home, User, Mail, BookOpen, Menu, X, LogIn, Crown, Home as Home2Icon, Home as Home3Icon, Home as Home4Icon } from 'lucide-react';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const navItems = [
     { name: 'Home', icon: Home, href: '/' },
+    { name: 'Home 2', icon: Home2Icon, href: '/home2' },
+    { name: 'Home 3', icon: Home3Icon, href: '/home3' },
+    { name: 'Home 4', icon: Home4Icon, href: '/home4' },
     { name: 'About', icon: User, href: '/about' },
+    { name: 'Membership', icon: Crown, href: '/membership' },
     { name: 'Blog', icon: BookOpen, href: '#' },
     { name: 'Contact', icon: Mail, href: '/contact' },
     { name: 'Login', icon: LogIn, href: '/login' },

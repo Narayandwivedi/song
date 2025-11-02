@@ -1,12 +1,12 @@
 import React from 'react';
 import Hero from '../components/Hero';
-import SongList from '../components/SongList';
+import MembershipPreview from '../components/MembershipPreview';
 
 const Home = () => {
   return (
     <div>
       <Hero />
-      <SongList />
+      <MembershipPreview />
     </div>
   );
 };
